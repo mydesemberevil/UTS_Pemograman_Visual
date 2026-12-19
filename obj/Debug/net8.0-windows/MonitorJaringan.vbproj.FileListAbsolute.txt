@@ -1,0 +1,15 @@
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\bin\Debug\net8.0-windows\MonitorJaringan.exe
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\bin\Debug\net8.0-windows\MonitorJaringan.deps.json
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\bin\Debug\net8.0-windows\MonitorJaringan.runtimeconfig.json
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\bin\Debug\net8.0-windows\MonitorJaringan.dll
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\bin\Debug\net8.0-windows\MonitorJaringan.pdb
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJaringan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJaringan.AssemblyInfoInputs.cache
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJaringan.AssemblyInfo.vb
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJaringan.vbproj.CoreCompileInputs.cache
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJaringan.dll
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\refint\MonitorJaringan.dll
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJaringan.pdb
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJaringan.genruntimeconfig.cache
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\ref\MonitorJaringan.dll
+C:\Users\UnsiaPurnomo\Desktop\MonitorJaringan\obj\Debug\net8.0-windows\MonitorJ.F59F066A.Up2Date
